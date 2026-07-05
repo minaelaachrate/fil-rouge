@@ -1,0 +1,16 @@
+Nom de la Colonne (Excel/Python),Type,Rôle pour l'application SyntraCare,Source de la Donnée
+PharmGKB Subject ID,string,Identifiant unique du patient (Clé Primaire).,100% Réelle
+Gender,string,Sexe biologique du patient (male / female).,100% Réelle
+Age,string,Tranche d'âge par décennie (permet d'isoler les ≥70 ans).,100% Réelle
+Height (cm),float,Taille du patient en centimètres.,100% Réelle
+Weight (kg),float,Poids du patient en kilogrammes.,100% Réelle
+VKORC1 genotype,string,Profil génétique : Détermine la sensibilité initiale à la molécule.,100% Réelle (Génétique)
+CYP2C9 genotype,string,Profil génétique : Détermine la vitesse d'élimination par le foie.,100% Réelle (Génétique)
+Race,string,Origine ethnique (facteur de variabilité des gènes CYP/VKORC1).,100% Réelle
+Target INR,float,Objectif cible d'INR idéal prescrit par le cardiologue.,100% Réelle
+INR on Reported Dose...,float,Valeur actuelle de l'INR mesurée en laboratoire.,100% Réelle
+Therapeutic Dose of Warfarin,float,Dose consommée par le patient (exprimée en mg/semaine).,100% Réelle
+Score_Risque_Patient,string,Niveau de risque calculé (Faible / Modéré / Élevé).,Calculée (Règle Métier)
+Tendance_Risque,string,Type de danger détecté (Hémorragie / Thrombose / Stable).,Calculée (Règle Métier)
+Evaluation_Dosage,string,Suggestion de modification de dose (Surdose / Sous-dose / Idéal).,Calculée (Règle Métier)
+Niveau_Urgence,string,Priorisation médicale pour le médecin (Critique / Attention / Routine).,Calculée (Règle Métier)

@@ -1,0 +1,14 @@
+💡 Ce que ces images apportent comme valeur pour ton Jury :
+La preuve de l'authenticité (Zéro Fake Data) : En montrant ces captures, tu prouves au jury que tu travailles sur le dataset officiel de l'IWPC (International Warfarin Pharmacogenetics Consortium) hébergé par PharmGKB. C'est une base de données médicale internationale de référence.
+
+La validation des unités : L'onglet Metadata (quatrième capture) confirme noir sur blanc que la dose de Warfarine (Therapeutic Dose of Warfarin) est mesurée en mg/week (milligrammes par semaine). C'est un détail méthodologique excellent à mentionner à l'oral.
+
+Le nettoyage des données (Data Cleaning) : Ta dernière capture d'écran montre de nombreuses cases marquées NA (notamment dans les colonnes Diabetes, Valve Replacement ou Comorbidities). Cela justifie parfaitement l'utilisation de la ligne de code df.replace('NA', np.nan).dropna(...) dans ton script pour nettoyer proprement le fichier avant de l'envoyer vers Power BI.
+
+
+🎯 Étape 4 : Alignement avec les Besoins du Dashboard (Power BI)
+Ces champs enrichis en Markdown permettent de concevoir directement l'interface utilisateur de SyntraCare :
+
+Vue "Live Monitoring" : Un tableau filtré pour n'afficher que les lignes de niveau 1 - Urgence Critique pour des actions correctives immédiates.
+
+Aide à la Décision : Graphiques de répartition des alertes de Evaluation_Dosage pour planifier les ajustements de prescriptions de la semaine.

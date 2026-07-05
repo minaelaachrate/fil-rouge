@@ -1,0 +1,116 @@
+SYNTRACARE
+Cahier des Charges Global
+Projet Produit + Data Analyst
+
+
+1. Présentation du projet
+SyntraCare est une application mobile de santé digitale dédiée au suivi des patients sous traitement anticoagulant (INR / TP).
+L’objectif principal est d’améliorer la précision du dosage, réduire les erreurs médicales et offrir un suivi structuré entre patient et médecin.
+Le produit se positionne comme une solution intelligente permettant de piloter le traitement médical au quotidien.
+2. Fonctionnalités actuelles du produit
+- Authentification (inscription / connexion)
+- Gestion des profils (patient / médecin)
+- Saisie et suivi des analyses médicales
+- Gestion des cycles de dosage
+- Génération automatique du planning de traitement
+- Suivi du traitement médicamenteux
+
+Le cœur du système repose sur :
+Analyse → Dosage → Planning
+
+
+
+
+3. Stack technique
+Backend :
+- Node.js / Express
+- MongoDB (Mongoose)
+Mobile :
+- React Native / react JS
+
+Architecture :
+- API REST
+- Authentification JWT
+- Architecture modulaire et scalable
+Le système est conçu pour évoluer vers une architecture data-driven.
+
+4. Contexte métier et problématique
+Dans la gestion des traitements anticoagulants :
+- Les patients oublient leurs prises
+- Les analyses ne sont pas régulières
+- Les dosages sont mal suivis
+- Les données sont dispersées
+Ces problèmes entraînent des complications médicales évitables.
+La problématique devient donc :
+Comment améliorer le suivi des patients et réduire les risques grâce à l’exploitation des données ?
+
+
+
+5. Problématique Data Analyst
+Comment utiliser les données de SyntraCare pour :
+- mesurer l’adhérence au traitement
+- détecter les patients à risque
+- améliorer la prise de décision médicale
+
+Ce projet transforme SyntraCare en plateforme intelligente basée sur la donnée.
+
+6. Objectifs analytiques
+- analyser le comportement des patients
+- identifier les patterns de non-adhérence
+- mesurer la stabilité des résultats INR
+- détecter les anomalies
+- produire des recommandations exploitables
+
+7. KPI clés
+- taux de respect du traitement
+- fréquence des analyses
+- taux de retard
+- variation INR
+- score de risque patient
+
+8. Sources de données
+Source principale :
+- données internes SyntraCare (analyses, dosage, planning) 
+Attention : Pas Encore Exist
+
+Source secondaire :
+- données simulées enrichies ou open data
+
+Objectif : Croiser les données pour produire des analyses fiables.
+
+
+
+9. Pipeline data
+1. Extraction (MongoDB → CSV/JSON)
+2. Nettoyage (valeurs manquantes, doublons)
+3. Transformation (formats, agrégations)
+4. Modélisation (schéma en étoile)
+5. Stockage (dataset prêt pour BI)
+10. Analyse
+- Analyse exploratoire (EDA)
+- Analyse statistique (corrélations)
+- Segmentation patients
+- Identification des risques
+11. Dashboard
+- Vue globale KPI
+- Analyse détaillée
+- Identification des patients à risque
+- Visualisations interactives
+
+Outils possibles :
+Power BI / Tableau
+
+12. Valeur stratégique
+Ce projet permet :
+
+- d’ajouter une couche intelligence au produit
+- d’améliorer la qualité des décisions médicales
+- de créer un avantage concurrentiel
+- de renforcer la crédibilité auprès des investisseurs
+13. Conclusion
+SyntraCare évolue d’une application fonctionnelle vers une plateforme data-driven.
+
+Ce projet Data Analyst constitue une étape clé pour :
+- améliorer le produit
+- structurer la donnée
+- créer de la valeur métier

@@ -1,0 +1,119 @@
+Contexte du projet
+Dans le cadre de votre formation Data Analyst, vous réalisez un projet fil rouge constituant votre projet de fin de parcours.
+
+Ce projet a pour objectif de :
+
+mobiliser l’ensemble des compétences techniques et analytiques acquises ;
+démontrer votre capacité à répondre à un besoin métier réel à travers une solution data complète ;
+concevoir un pipeline de données fiable, automatisé et exploitable par des décideurs.
+Le projet couvre l’intégralité du cycle de vie de la donnée, de la compréhension du besoin métier jusqu’à la restitution décisionnelle.
+
+🧠 Approche attendue : Data Storytelling
+L’ensemble des livrables (rapport, dashboard, soutenance) doit s’inscrire dans une démarche de data storytelling structurée.
+
+Votre projet doit clairement mettre en évidence :
+
+le contexte métier et les enjeux ;
+la problématique analytique ;
+le parcours de la donnée (sources, transformations, stockage) ;
+les choix analytiques réalisés ;
+les insights obtenus ;
+les recommandations métier.
+📌 Choix du sujet
+Le sujet du projet est libre mais doit obligatoirement être validé par le formateur.
+
+Il doit répondre aux critères suivants :
+
+pertinence métier réelle ;
+faisabilité technique ;
+richesse analytique suffisante ;
+disponibilité et diversité des données.
+🗂️ Sources de données
+Les sources de données doivent être sélectionnées en fonction de la problématique métier
+
+et des objectifs analytiques.
+
+Le projet doit inclure :
+
+au minimum 2 sources de données distinctes
+une capacité à croiser et enrichir les données (jointures, agrégations, consolidation)
+Les sources peuvent inclure :
+
+fichiers (CSV, Excel…)
+APIs
+bases de données relationnelles
+open data
+logs ou données applicatives
+Les données doivent faire l’objet de :
+
+une analyse de qualité (complétude, cohérence, fiabilité)
+une documentation claire (origine, structure, fréquence)
+une justification métier
+⚠️ La pertinence des sources sera évaluée en priorité, et non leur quantité.
+
+Une complexité supplémentaire sera valorisée si elle est justifiée (sources hétérogènes, volumétrie, etc.).
+
+🧩 Étapes du projet
+1. Organisation et pilotage
+Mise en place d’un outil de gestion de projet
+Définition des tâches, jalons et livrables
+Suivi de l’avancement et gestion des priorités
+2. Cadrage métier
+Analyse du contexte métier
+Reformulation en problématique analytique
+Définition des objectifs
+Définition des KPI (minimum 5, actionnables et justifiés)
+Rédaction d’un cahier des charges structuré
+3. Collecte et extraction des données
+Identification des sources
+Analyse des formats, volumes et qualité
+Mise en place d’un processus d’extraction automatisé (scripts ou pipeline)
+4. Analyse exploratoire (EDA)
+Statistiques descriptives
+Analyse des distributions
+Détection des anomalies et valeurs manquantes
+Visualisations exploratoires
+Identification de premiers insights exploitables
+5. Nettoyage, préparation et modélisation
+Traitement des valeurs manquantes et incohérences
+Suppression des doublons
+Normalisation des formats
+Modélisation des données
+Mise en place d’un modèle structuré :modèle relationnel ou schéma en étoile (fortement recommandé pour la BI)
+Définition des clés et relations
+Justification des choix
+6. Analyse et construction des indicateurs
+Calcul des KPI
+Analyse des tendances et segments
+Analyse des corrélations
+Préparation des datasets pour la visualisation
+7. Analyse statistique
+Mise en place de tests adaptés (t-test, chi², corrélation…)
+Validation des hypothèses
+Interprétation métier des résultats
+8. Visualisation et dashboard
+Le dashboard doit contenir :
+une page de synthèse (KPI principaux)
+une page d’analyse détaillée
+des filtres interactifs
+une navigation claire
+Les visualisations doivent être :
+lisibles
+pertinentes
+orientées prise de décision
+9. Automatisation
+Le projet doit permettre une mise à jour automatique des données :
+
+scripts planifiés
+pipelines
+ou actualisation automatique
+10. Restitution
+Présentation orale structurée
+Démonstration du pipeline et du dashboard
+Recommandations métier argumentées
+⚙️ Éléments optionnels (bonus)
+utilisation du cloud (Azure, GCP…)
+outils ETL / orchestration (Airflow, Talend…)
+machine learning (prédiction, segmentation…)
+data warehouse / data lake
+optimisation des performances
